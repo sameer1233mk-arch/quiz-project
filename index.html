@@ -13,8 +13,6 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .float-f{position:fixed;pointer-events:none;z-index:0;font-family:monospace;font-size:.78rem;color:rgba(58,127,255,.15);animation:floatUp var(--fd,18s) linear infinite var(--fdl,0s);white-space:nowrap;}
 @keyframes floatUp{0%{transform:translateY(105vh);opacity:0;}10%{opacity:1;}90%{opacity:1;}100%{transform:translateY(-10vh);opacity:0;}}
 .wrap{width:100%;max-width:700px;position:relative;z-index:1;}
-
-/* top bar */
 .top-bar{background:linear-gradient(135deg,#0f1b3d,#1a2a5e);border-radius:14px;padding:11px 16px;margin-bottom:14px;display:flex;align-items:center;gap:12px;border:1px solid rgba(99,160,255,.2);box-shadow:0 4px 20px rgba(0,0,0,.5);}
 .tb-icon{width:40px;height:40px;background:rgba(58,127,255,.12);border:1.5px solid rgba(58,127,255,.3);border-radius:9px;display:flex;align-items:center;justify-content:center;flex-shrink:0;}
 .tb-sub{color:rgba(150,180,255,.6);font-size:.74rem;}
@@ -22,30 +20,20 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .tb-right{margin-right:auto;display:flex;gap:8px;}
 .teacher-btn{background:rgba(58,127,255,.1);border:1px solid rgba(58,127,255,.25);color:#7ab0ff;font-family:'Tajawal',sans-serif;font-size:.76rem;font-weight:700;padding:5px 12px;border-radius:50px;cursor:pointer;transition:all .2s;}
 .teacher-btn:hover{background:rgba(58,127,255,.2);border-color:var(--blue);}
-
-/* meter strip */
 .meter-strip{display:flex;gap:8px;margin-bottom:12px;}
 .meter-card{flex:1;background:var(--card);border:1px solid var(--border);border-radius:10px;padding:8px 11px;display:flex;align-items:center;gap:7px;}
 .meter-icon{font-size:1.1rem;}
 .meter-label{color:var(--muted);font-size:.68rem;font-weight:700;}
 .meter-val{color:var(--text);font-size:.92rem;font-weight:800;}
-
-/* screens */
 .screen{display:none;}
 .screen.active{display:block;animation:fadeIn .35s ease;}
 @keyframes fadeIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
-
-/* card */
 .card{background:var(--card);border:1px solid var(--border);border-radius:18px;overflow:hidden;box-shadow:0 14px 44px rgba(0,0,0,.6);}
 .card-accent{height:4px;background:linear-gradient(90deg,#1a3a8f,#3a7fff,#60b0ff,#3a7fff,#1a3a8f);background-size:200%;animation:shimmer 3s linear infinite;}
 @keyframes shimmer{from{background-position:100%}to{background-position:-100%}}
 .card-body{padding:26px 22px;}
 .w-center{text-align:center;}
-
-/* wave hero */
 .wave-hero{width:100%;height:60px;margin-bottom:14px;background:linear-gradient(180deg,rgba(58,127,255,.05),transparent);border-radius:10px;overflow:hidden;}
-
-/* welcome */
 .subject-tag{display:inline-block;background:rgba(58,127,255,.12);border:1px solid rgba(58,127,255,.3);color:#7ab0ff;font-size:.76rem;font-weight:800;padding:3px 13px;border-radius:50px;margin-bottom:7px;}
 .w-title{font-family:'Amiri',serif;font-size:1.85rem;color:#d8e8ff;margin-bottom:4px;}
 .w-title span{color:var(--blue);}
@@ -66,8 +54,6 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .start-btn:hover{transform:translateY(-2px);box-shadow:0 10px 28px rgba(58,127,255,.5);}
 .formula-bar{display:flex;gap:6px;flex-wrap:wrap;justify-content:center;margin-top:14px;}
 .fml{background:rgba(58,127,255,.08);border:1px solid rgba(58,127,255,.2);color:#7ab0ff;font-family:monospace;font-size:.76rem;padding:3px 9px;border-radius:6px;}
-
-/* quiz */
 .qhdr{background:var(--card);border:1px solid var(--border);border-radius:12px;overflow:hidden;margin-bottom:11px;}
 .qhdr-accent{height:3px;background:linear-gradient(90deg,#1a3a8f,#3a7fff,#60b0ff);}
 .qhdr-inner{padding:8px 15px;display:flex;justify-content:space-between;align-items:center;}
@@ -94,8 +80,6 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .q-score-pill{background:rgba(58,127,255,.08);border:1px solid rgba(58,127,255,.2);color:#7ab0ff;font-size:.76rem;font-weight:700;padding:4px 11px;border-radius:50px;}
 .next-btn{background:var(--card);color:#c8d8ff;border:1.5px solid rgba(58,127,255,.3);padding:9px 22px;border-radius:50px;font-family:'Tajawal',sans-serif;font-size:.88rem;font-weight:700;cursor:pointer;display:none;transition:all .2s;}
 .next-btn:hover{border-color:var(--blue);background:rgba(58,127,255,.09);}
-
-/* result */
 .r-ring{width:115px;height:115px;border-radius:50%;margin:0 auto 16px;background:var(--card);border:4px solid var(--blue);display:flex;align-items:center;justify-content:center;position:relative;animation:ringGlow 2s infinite alternate;}
 @keyframes ringGlow{from{box-shadow:0 0 0 3px rgba(58,127,255,.1),0 0 20px rgba(58,127,255,.15)}to{box-shadow:0 0 0 6px rgba(58,127,255,.2),0 0 40px rgba(58,127,255,.4)}}
 .r-icon{position:absolute;top:-12px;left:50%;transform:translateX(-50%);font-size:1.3rem;}
@@ -115,8 +99,6 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .review-btn:hover{background:rgba(40,180,120,.2);}
 .retry-btn{background:transparent;color:rgba(180,200,255,.4);border:1.5px solid rgba(180,200,255,.14);padding:10px 24px;border-radius:50px;font-family:'Tajawal',sans-serif;font-size:.86rem;font-weight:700;cursor:pointer;transition:all .2s;}
 .retry-btn:hover{border-color:rgba(180,200,255,.4);color:#c8d8ff;}
-
-/* ── REVIEW SCREEN ── */
 .review-header{background:var(--card);border:1px solid var(--border);border-radius:12px;padding:12px 16px;margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;}
 .review-title{color:#7ab0ff;font-size:.9rem;font-weight:800;}
 .review-sub{color:var(--muted);font-size:.76rem;}
@@ -135,8 +117,6 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .review-explanation{margin:0 14px 12px;padding:9px 12px;background:rgba(58,127,255,.07);border:1px solid rgba(58,127,255,.2);border-radius:8px;font-size:.8rem;color:#7ab0ff;font-weight:600;line-height:1.6;}
 .back-to-result{background:var(--card);color:#7ab0ff;border:1.5px solid rgba(58,127,255,.3);padding:10px 22px;border-radius:50px;font-family:'Tajawal',sans-serif;font-size:.88rem;font-weight:700;cursor:pointer;width:100%;margin-top:6px;transition:all .2s;}
 .back-to-result:hover{border-color:var(--blue);background:rgba(58,127,255,.09);}
-
-/* ── TEACHER MODE ── */
 .teacher-modal{position:fixed;inset:0;background:rgba(0,0,0,.75);z-index:100;display:none;align-items:center;justify-content:center;padding:20px;}
 .teacher-modal.open{display:flex;}
 .teacher-box{background:#0e1422;border:1px solid rgba(99,160,255,.25);border-radius:18px;padding:28px 24px;width:100%;max-width:480px;animation:fadeIn .3s ease;}
@@ -148,8 +128,6 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .teacher-enter-btn{background:linear-gradient(135deg,#1a4abf,#3a7fff);color:#fff;border:none;padding:11px 18px;border-radius:10px;font-family:'Tajawal',sans-serif;font-size:.9rem;font-weight:800;cursor:pointer;}
 .teacher-close{display:block;margin:0 auto;background:transparent;color:rgba(180,200,255,.35);border:none;font-family:'Tajawal',sans-serif;font-size:.8rem;cursor:pointer;text-decoration:underline;margin-top:10px;}
 .teacher-err{color:#ff8888;font-size:.8rem;text-align:center;margin-bottom:10px;display:none;}
-
-/* teacher dashboard */
 .t-dash-header{background:linear-gradient(135deg,#0d1f4f,#1a4abf);border-radius:14px;padding:16px 18px;margin-bottom:14px;}
 .t-dash-title{color:#c8d8ff;font-size:1rem;font-weight:800;margin-bottom:2px;}
 .t-dash-sub{color:rgba(150,180,255,.55);font-size:.76rem;}
@@ -174,10 +152,13 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .t-q-bar-fill.bad{background:linear-gradient(90deg,#dc3c3c,#ff8888);}
 .t-q-pct{color:var(--muted);font-size:.7rem;font-weight:700;flex-shrink:0;width:30px;text-align:left;}
 .t-empty{text-align:center;color:var(--muted);font-size:.86rem;padding:24px;background:var(--card);border:1px dashed rgba(99,160,255,.2);border-radius:12px;}
-.t-logout{background:transparent;color:rgba(180,200,255,.35);border:1.5px solid rgba(180,200,255,.15);padding:9px 22px;border-radius:50px;font-family:'Tajawal',sans-serif;font-size:.82rem;cursor:pointer;width:100%;margin-top:6px;transition:all .2s;}
-.t-logout:hover{border-color:rgba(180,200,255,.4);color:#c8d8ff;}
-
-/* certificate */
+.t-btns{display:flex;gap:8px;margin-top:6px;}
+.t-btn{flex:1;background:transparent;border:1.5px solid rgba(180,200,255,.15);padding:9px 14px;border-radius:50px;font-family:'Tajawal',sans-serif;font-size:.82rem;cursor:pointer;transition:all .2s;color:rgba(180,200,255,.4);}
+.t-btn:hover{border-color:rgba(180,200,255,.4);color:#c8d8ff;}
+.t-btn.blue{color:#7ab0ff;border-color:rgba(58,127,255,.25);}
+.t-btn.blue:hover{border-color:var(--blue);background:rgba(58,127,255,.09);}
+.t-btn.red{color:#ffaaaa;border-color:rgba(220,60,60,.25);}
+.t-btn.red:hover{border-color:#dc3c3c;background:rgba(220,60,60,.07);}
 #cert-page .card{background:#fff;border:none;border-radius:0;box-shadow:0 0 0 1px #b8cef0,0 0 0 5px #1a4abf,0 0 0 7px var(--gold),0 0 0 9px #1a4abf,0 24px 55px rgba(0,0,0,.7);position:relative;overflow:visible;}
 #cert-page .card::before{content:'';position:absolute;inset:10px;border:1.5px solid #b8cef0;pointer-events:none;z-index:2;}
 #cert-page .card::after{content:'';position:absolute;inset:14px;border:0.5px solid rgba(26,74,191,.2);pointer-events:none;z-index:2;}
@@ -218,7 +199,7 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
 .cert-info-bar span{font-family:'Tajawal',sans-serif;font-size:.76rem;color:#1a2a50;font-weight:800;}
 .cert-info-bar span b{color:#1a4abf;}
 .back-btn{display:block;margin:10px auto 0;background:transparent;color:rgba(255,255,255,.3);border:none;font-family:'Tajawal',sans-serif;font-size:.78rem;cursor:pointer;text-decoration:underline;}
-
+@keyframes confettiFall{0%{transform:translateY(0) rotate(0deg);opacity:1}100%{transform:translateY(110vh) rotate(720deg);opacity:0}}
 @media(max-width:480px){
   .card-body{padding:18px 14px;}
   .w-title{font-size:1.5rem;}
@@ -387,7 +368,7 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
         <div class="cert-formula-row">v = f × λ <span>|</span> T = 1/f <span>|</span> E = hf <span>|</span> n = c/v</div>
         <div class="cert-div" style="margin-bottom:12px"><div class="cert-div-line rev"></div><div class="cert-div-diamond"></div><div class="cert-div-line"></div></div>
         <div class="cert-footer">
-          <div class="cert-sig">          <div class="cert-sig-name">عبدالرحمن بدري</div><div class="cert-sig-line"></div><div class="cert-sig-label">المشرف التعليمي</div></div>
+          <div class="cert-sig"><div class="cert-sig-name">عبدالرحمن بدري</div><div class="cert-sig-line"></div><div class="cert-sig-label">المشرف التعليمي</div></div>
           <div style="text-align:center;flex-shrink:0"><span class="cert-date" id="certDate"></span><div style="margin-top:5px"><svg width="34" height="34" viewBox="0 0 34 34" fill="none"><circle cx="17" cy="17" r="16" stroke="#d4a843" stroke-width="1"/><circle cx="17" cy="17" r="12" stroke="rgba(212,168,67,.3)" stroke-width=".5"/><text x="17" y="21" text-anchor="middle" font-size="11" fill="#1a4abf" font-weight="700" font-family="Tajawal">✦</text></svg></div></div>
           <div class="cert-sig"><div class="cert-sig-name">منار الإيمان</div><div class="cert-sig-line"></div><div class="cert-sig-label">ختم المؤسسة</div></div>
         </div>
@@ -396,8 +377,7 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
       </div>
     </div>
     <div class="cert-info-bar">
-      <span>📚 إعداد الطالب: <b>سمير عبد الله حسن</b></span>
-      <span>👨‍🏫 المشرف: <b>عبد الرحمن</b></span>
+      <span>👨‍🏫 المشرف: <b>عبدالرحمن بدري</b></span>
       <span>🏫 المؤسسة: <b>مدرسة منار الإيمان الخاصة</b></span>
     </div>
     <button class="back-btn" onclick="show('screen-result')">← العودة للنتيجة</button>
@@ -409,22 +389,19 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
       <div class="t-dash-title">👨‍🏫 لوحة تحكم المعلم</div>
       <div class="t-dash-sub">إحصائيات الطلاب — اختبار سلوك الموجات</div>
     </div>
-
-    <div class="t-stat-grid" id="tStatGrid">
+    <div class="t-stat-grid">
       <div class="t-stat"><div class="t-stat-icon">👥</div><div class="t-stat-val" id="tTotal">0</div><div class="t-stat-label">إجمالي الطلاب</div></div>
       <div class="t-stat"><div class="t-stat-icon">📊</div><div class="t-stat-val" id="tAvg">—</div><div class="t-stat-label">متوسط الدرجات</div></div>
       <div class="t-stat"><div class="t-stat-icon">🏆</div><div class="t-stat-val" id="tTop">—</div><div class="t-stat-label">أعلى درجة</div></div>
     </div>
-
     <div class="t-section-title">📋 سجل الطلاب</div>
     <div id="tStudentList"></div>
-
     <div class="t-section-title" style="margin-top:14px">📉 أصعب الأسئلة (نسبة الخطأ)</div>
     <div id="tQBars"></div>
-
-    <div style="display:flex;gap:8px;margin-top:6px;">
-      <button class="t-logout" style="flex:1" onclick="show('screen-welcome')">← الخروج</button>
-      <button class="t-logout" style="flex:1;color:#ffaaaa;border-color:rgba(220,60,60,.25);" onclick="clearStudents()">🗑️ مسح كل البيانات</button>
+    <div class="t-btns">
+      <button class="t-btn" onclick="show('screen-welcome')">← الخروج</button>
+      <button class="t-btn blue" onclick="renderTeacher()">🔄 تحديث</button>
+      <button class="t-btn red" onclick="clearStudents()">🗑️ مسح الكل</button>
     </div>
   </div>
 </div>
@@ -439,7 +416,6 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
       <input class="teacher-pass-input" id="teacherPass" type="password" placeholder="كلمة المرور..." onkeydown="if(event.key==='Enter')checkTeacher()"/>
       <button class="teacher-enter-btn" onclick="checkTeacher()">دخول</button>
     </div>
-    
     <button class="teacher-close" onclick="closeTeacherModal()">إلغاء</button>
   </div>
 </div>
@@ -480,24 +456,6 @@ body{font-family:'Tajawal',sans-serif;background:var(--bg);min-height:100vh;disp
   document.body.appendChild(el);
 });
 
-/* ── Quiz data ── */
-const ALL_QS=[
-  {q:"ما هي العلاقة بين سرعة الموجة وتردّدها وطولها الموجي؟",opts:["v = f / λ","v = λ / f","v = f × λ","v = f + λ"],ans:2,exp:"سرعة الموجة = التردد × الطول الموجي (v = f × λ)، وهي المعادلة الأساسية للموجات."},
-  {q:"ما الذي يحدث لتردد الموجة الضوئية عند انتقالها من الهواء إلى الزجاج؟",opts:["يبقى ثابتاً","يتضاعف","يزداد","ينقص إلى النصف"],ans:0,exp:"التردد لا يتغير عند انتقال الموجة بين وسطين مختلفين؛ فقط السرعة والطول الموجي يتغيران."},
-  {q:"ما ظاهرة انعكاس الموجة؟",opts:["تداخل موجتين لإنتاج موجة جديدة","تغيير اتجاه الموجة عند تغيير الوسط","انحناء الموجة عند مرورها بحافة","ارتداد الموجة عن السطح الذي تصطدم به"],ans:3,exp:"الانعكاس هو ارتداد الموجة عن سطح عاكس مع تساوي زاوية السقوط وزاوية الانعكاس."},
-  {q:"في ظاهرة الحيود، تنحني الموجة أكثر عندما:",opts:["تزداد سرعة الموجة","يكون الحاجز مساوياً للطول الموجي أو أصغر","ينقص تردد الموجة","يكون الحاجز أكبر من الطول الموجي"],ans:1,exp:"يكون الحيود أوضح وأكبر عندما تكون فتحة الحاجز مقاربةً للطول الموجي أو أصغر منه."},
-  {q:"ما نوع التداخل الذي يحدث عندما تلتقي قمة موجة مع قاع موجة أخرى؟",opts:["رنين","تداخل بنّاء","تداخل هدّام","تداخل محايد"],ans:2,exp:"التداخل الهدام يحدث عند التقاء قمة مع قاع، مما يُقلل سعة الموجة الناتجة أو يلغيها."},
-  {q:"ما الذي يُعبّر عنه الطول الموجي للموجة؟",opts:["الزمن اللازم لاهتزازة كاملة","ارتفاع الموجة عن مستوى الراحة","عدد الاهتزازات في الثانية","المسافة بين قمتين متتاليتين"],ans:3,exp:"الطول الموجي (λ) هو المسافة بين قمتين متتاليتين أو قاعين متتاليين في الموجة."},
-  {q:"في ظاهرة انكسار الموجة، ما الذي يتغير عند انتقالها بين وسطين؟",opts:["السرعة والطول الموجي","التردد فقط","السعة فقط","التردد والسعة"],ans:0,exp:"عند الانكسار تتغير السرعة والطول الموجي بسبب تغير الوسط، أما التردد فيبقى ثابتاً."},
-  {q:"ما تأثير مضاعفة تردد الموجة على طولها الموجي (مع ثبات السرعة)؟",opts:["يتضاعف أربع مرات","يتضاعف الطول الموجي","يبقى الطول الموجي ثابتاً","ينقص الطول الموجي إلى النصف"],ans:3,exp:"بما أن v = f × λ وv ثابت، فإن مضاعفة f تجعل λ ينقص إلى النصف (علاقة عكسية)."},
-  {q:"ما تعريف السعة في الموجة؟",opts:["سرعة انتشار الموجة","أقصى إزاحة للوسط عن موضع الاتزان","المسافة بين قمتين","عدد الموجات في المتر الواحد"],ans:1,exp:"السعة هي أقصى إزاحة لجزيئات الوسط عن موضع اتزانها، وترتبط طردياً بطاقة الموجة."},
-  {q:"ما الشرط الأساسي لحدوث الرنين في جسم ما؟",opts:["أن يكون الوسط مائياً","أن تكون سعة الموجة كبيرة جداً","أن يتساوى تردد الموجة الخارجية مع التردد الطبيعي للجسم","أن تكون سرعة الموجة عالية جداً"],ans:2,exp:"يحدث الرنين عندما يتطابق تردد القوة الخارجية مع التردد الطبيعي للجسم، مما يُضخّم السعة."}
-];
-
-const arNums=['الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع','الثامن','التاسع','العاشر'];
-const ltrs=['أ','ب','ج','د'];
-const TEACHER_PASS='Abdulrahman';
-
 /* ── Sounds ── */
 function playSound(type){
   try{
@@ -510,7 +468,7 @@ function playSound(type){
       g.gain.setValueAtTime(.25,ctx.currentTime);
       g.gain.exponentialRampToValueAtTime(.001,ctx.currentTime+.35);
       o.start();o.stop(ctx.currentTime+.35);
-    }else{
+    } else {
       o.type='sawtooth';
       o.frequency.setValueAtTime(250,ctx.currentTime);
       o.frequency.setValueAtTime(180,ctx.currentTime+.12);
@@ -538,22 +496,44 @@ function launchConfetti(){
     p.style.cssText=`position:absolute;top:-20px;left:${left}%;width:${size}px;height:${size}px;background:${color};border-radius:${Math.random()>.5?'50%':'2px'};animation:confettiFall ${dur}s ${delay}s ease-in forwards;transform:rotate(${rot}deg);opacity:.95;`;
     container.appendChild(p);
   }
-  if(!document.getElementById('confettiStyle')){
-    const s=document.createElement('style');s.id='confettiStyle';
-    s.textContent='@keyframes confettiFall{0%{transform:translateY(0) rotate(0deg);opacity:1}100%{transform:translateY(110vh) rotate(720deg);opacity:0}}';
-    document.head.appendChild(s);
-  }
   setTimeout(()=>container.remove(),4500);
 }
 
+/* ── Storage helpers ── */
+async function loadStudents(){
+  try{
+    const r=await window.storage.get('quiz_students',true);
+    return r ? JSON.parse(r.value) : [];
+  }catch(e){return [];}
+}
+
+async function saveStudents(arr){
+  try{await window.storage.set('quiz_students',JSON.stringify(arr),true);}catch(e){}
+}
+
+/* ── Quiz data ── */
+const ALL_QS=[
+  {q:"ما هي العلاقة بين سرعة الموجة وتردّدها وطولها الموجي؟",opts:["v = f / λ","v = λ / f","v = f × λ","v = f + λ"],ans:2,exp:"سرعة الموجة = التردد × الطول الموجي (v = f × λ)، وهي المعادلة الأساسية للموجات."},
+  {q:"ما الذي يحدث لتردد الموجة الضوئية عند انتقالها من الهواء إلى الزجاج؟",opts:["يبقى ثابتاً","يتضاعف","يزداد","ينقص إلى النصف"],ans:0,exp:"التردد لا يتغير عند انتقال الموجة بين وسطين مختلفين؛ فقط السرعة والطول الموجي يتغيران."},
+  {q:"ما ظاهرة انعكاس الموجة؟",opts:["تداخل موجتين لإنتاج موجة جديدة","تغيير اتجاه الموجة عند تغيير الوسط","انحناء الموجة عند مرورها بحافة","ارتداد الموجة عن السطح الذي تصطدم به"],ans:3,exp:"الانعكاس هو ارتداد الموجة عن سطح عاكس مع تساوي زاوية السقوط وزاوية الانعكاس."},
+  {q:"في ظاهرة الحيود، تنحني الموجة أكثر عندما:",opts:["تزداد سرعة الموجة","يكون الحاجز مساوياً للطول الموجي أو أصغر","ينقص تردد الموجة","يكون الحاجز أكبر من الطول الموجي"],ans:1,exp:"يكون الحيود أوضح وأكبر عندما تكون فتحة الحاجز مقاربةً للطول الموجي أو أصغر منه."},
+  {q:"ما نوع التداخل الذي يحدث عندما تلتقي قمة موجة مع قاع موجة أخرى؟",opts:["رنين","تداخل بنّاء","تداخل هدّام","تداخل محايد"],ans:2,exp:"التداخل الهدام يحدث عند التقاء قمة مع قاع، مما يُقلل سعة الموجة الناتجة أو يلغيها."},
+  {q:"ما الذي يُعبّر عنه الطول الموجي للموجة؟",opts:["الزمن اللازم لاهتزازة كاملة","ارتفاع الموجة عن مستوى الراحة","عدد الاهتزازات في الثانية","المسافة بين قمتين متتاليتين"],ans:3,exp:"الطول الموجي (λ) هو المسافة بين قمتين متتاليتين أو قاعين متتاليين في الموجة."},
+  {q:"في ظاهرة انكسار الموجة، ما الذي يتغير عند انتقالها بين وسطين؟",opts:["السرعة والطول الموجي","التردد فقط","السعة فقط","التردد والسعة"],ans:0,exp:"عند الانكسار تتغير السرعة والطول الموجي بسبب تغير الوسط، أما التردد فيبقى ثابتاً."},
+  {q:"ما تأثير مضاعفة تردد الموجة على طولها الموجي (مع ثبات السرعة)؟",opts:["يتضاعف أربع مرات","يتضاعف الطول الموجي","يبقى الطول الموجي ثابتاً","ينقص الطول الموجي إلى النصف"],ans:3,exp:"بما أن v = f × λ وv ثابت، فإن مضاعفة f تجعل λ ينقص إلى النصف (علاقة عكسية)."},
+  {q:"ما تعريف السعة في الموجة؟",opts:["سرعة انتشار الموجة","أقصى إزاحة للوسط عن موضع الاتزان","المسافة بين قمتين","عدد الموجات في المتر الواحد"],ans:1,exp:"السعة هي أقصى إزاحة لجزيئات الوسط عن موضع اتزانها، وترتبط طردياً بطاقة الموجة."},
+  {q:"ما الشرط الأساسي لحدوث الرنين في جسم ما؟",opts:["أن يكون الوسط مائياً","أن تكون سعة الموجة كبيرة جداً","أن يتساوى تردد الموجة الخارجية مع التردد الطبيعي للجسم","أن تكون سرعة الموجة عالية جداً"],ans:2,exp:"يحدث الرنين عندما يتطابق تردد القوة الخارجية مع التردد الطبيعي للجسم، مما يُضخّم السعة."}
+];
+
+const arNums=['الأول','الثاني','الثالث','الرابع','الخامس','السادس','السابع','الثامن','التاسع','العاشر'];
+const ltrs=['أ','ب','ج','د'];
+const TEACHER_PASS='Abdulrahman';
+
 /* session state */
 let name='',cur=0,score=0,wrongs=0,answered=false;
-let qOrder=[],optOrders=[];
-let userAnswers=[];           // {chosen, correct}
-let qStats=Array(10).fill(null).map(()=>({right:0,wrong:0})); // per-question stats
-let students=JSON.parse(localStorage.getItem('quiz_students')||'[]');
-
-let activeQs=[];              // shuffled questions for this round
+let activeQs=[];
+let userAnswers=[];
+let qStats=Array(10).fill(null).map(()=>({right:0,wrong:0}));
 
 function shuffle(arr){return [...arr].sort(()=>Math.random()-.5);}
 
@@ -573,44 +553,53 @@ function openTeacherModal(){
 function closeTeacherModal(){document.getElementById('teacherModal').classList.remove('open');}
 function checkTeacher(){
   const v=document.getElementById('teacherPass').value.trim();
-  if(v===TEACHER_PASS){closeTeacherModal();renderTeacher();show('screen-teacher');}
+  if(v===TEACHER_PASS){closeTeacherModal();renderTeacher();}
   else{document.getElementById('teacherErr').style.display='block';}
 }
 
-function renderTeacher(){
+async function renderTeacher(){
+  show('screen-teacher');
+  const students=await loadStudents();
   document.getElementById('tTotal').textContent=students.length;
   if(students.length){
     const avg=(students.reduce((s,x)=>s+x.score,0)/students.length).toFixed(1);
     const top=Math.max(...students.map(x=>x.score));
     document.getElementById('tAvg').textContent=avg;
     document.getElementById('tTop').textContent=top+'/10';
-  }else{
+  } else {
     document.getElementById('tAvg').textContent='—';
     document.getElementById('tTop').textContent='—';
   }
-  /* student list */
   const sl=document.getElementById('tStudentList');
-  if(!students.length){sl.innerHTML='<div class="t-empty">لا يوجد طلاب بعد — سيظهرون هنا بعد إتمام الاختبار</div>';return;}
-  sl.innerHTML=students.map(s=>{
-    const cls=s.score>=8?'high':s.score>=5?'mid':'low';
-    const pct=Math.round(s.score/10*100);
-    const init=s.name.trim()[0]||'؟';
-    return `<div class="t-student-row">
-      <div class="t-student-avatar">${init}</div>
-      <div class="t-student-name">${s.name}</div>
-      <div class="t-student-score ${cls}">${s.score}/10 (${pct}%)</div>
-    </div>`;
-  }).join('');
-  /* question bars */
+  if(!students.length){
+    sl.innerHTML='<div class="t-empty">لا يوجد طلاب بعد — سيظهرون هنا بعد إتمام الاختبار</div>';
+  } else {
+    sl.innerHTML=students.map(s=>{
+      const cls=s.score>=8?'high':s.score>=5?'mid':'low';
+      const pct=Math.round(s.score/10*100);
+      const init=s.name.trim()[0]||'؟';
+      return `<div class="t-student-row">
+        <div class="t-student-avatar">${init}</div>
+        <div class="t-student-name">${s.name}<span style="color:var(--muted);font-size:.72rem;margin-right:6px;">${s.date||''}</span></div>
+        <div class="t-student-score ${cls}">${s.score}/10 (${pct}%)</div>
+      </div>`;
+    }).join('');
+  }
   const qb=document.getElementById('tQBars');
-  const bars=ALL_QS.map((_,i)=>{
+  qb.innerHTML=ALL_QS.map((_,i)=>{
     const st=qStats[i];const tot=st.right+st.wrong;
     if(!tot)return `<div class="t-q-bar-row"><div class="t-q-num">${i+1}</div><div class="t-q-bar-wrap"><div class="t-q-bar-fill good" style="width:0%"></div></div><div class="t-q-pct">—</div></div>`;
     const errPct=Math.round(st.wrong/tot*100);
-    const cls=errPct>=50?'bad':'good';
-    return `<div class="t-q-bar-row"><div class="t-q-num">${i+1}</div><div class="t-q-bar-wrap"><div class="t-q-bar-fill ${cls}" style="width:${errPct}%"></div></div><div class="t-q-pct">${errPct}%</div></div>`;
+    return `<div class="t-q-bar-row"><div class="t-q-num">${i+1}</div><div class="t-q-bar-wrap"><div class="t-q-bar-fill ${errPct>=50?'bad':'good'}" style="width:${errPct}%"></div></div><div class="t-q-pct">${errPct}%</div></div>`;
   }).join('');
-  qb.innerHTML=bars;
+}
+
+async function clearStudents(){
+  if(confirm('هل تريد مسح بيانات جميع الطلاب؟ لا يمكن التراجع.')){
+    try{await window.storage.delete('quiz_students',true);}catch(e){}
+    qStats=Array(10).fill(null).map(()=>({right:0,wrong:0}));
+    renderTeacher();
+  }
 }
 
 /* ── Quiz ── */
@@ -620,15 +609,11 @@ function startQuiz(){
     const inp=document.getElementById('nameInput');
     inp.style.borderColor='#dc3c3c';inp.placeholder='⚠️ اكتب اسمك أولاً';return;
   }
-  /* shuffle questions & option orders */
-  qOrder=shuffle([...Array(ALL_QS.length).keys()]);
-  optOrders=ALL_QS.map(q=>shuffle([...Array(q.opts.length).keys()]));
-  activeQs=qOrder.map((qi,pos)=>{
+  const qOrder=shuffle([...Array(ALL_QS.length).keys()]);
+  activeQs=qOrder.map(qi=>{
     const orig=ALL_QS[qi];
-    const optMap=optOrders[qi];
-    const shuffledOpts=optMap.map(i=>orig.opts[i]);
-    const newAns=optMap.indexOf(orig.ans);
-    return{...orig,opts:shuffledOpts,ans:newAns,origIdx:qi};
+    const optMap=shuffle([...Array(orig.opts.length).keys()]);
+    return{...orig,opts:optMap.map(i=>orig.opts[i]),ans:optMap.indexOf(orig.ans),origIdx:qi};
   });
   cur=0;score=0;wrongs=0;userAnswers=[];
   document.getElementById('hdrName').textContent=name;
@@ -670,9 +655,7 @@ function pick(idx,btn){
   const isRight=idx===q.ans;
   if(isRight){btn.classList.add('correct');score++;playSound('correct');}
   else{btn.classList.add('wrong');document.querySelectorAll('.opt')[q.ans].classList.add('correct');wrongs++;playSound('wrong');}
-  /* record */
   userAnswers.push({chosen:idx,correct:q.ans,isRight,qIdx:cur});
-  /* update global q stats */
   const oi=q.origIdx;
   if(isRight)qStats[oi].right++;else qStats[oi].wrong++;
   const fb=document.getElementById('fb');
@@ -687,11 +670,10 @@ function pick(idx,btn){
 
 function nextQ(){cur++;if(cur>=activeQs.length)showResult();else renderQ();}
 
-function showResult(){
-  /* save student */
+async function showResult(){
+  const students=await loadStudents();
   students.push({name,score,date:new Date().toLocaleDateString('ar-SA')});
-  localStorage.setItem('quiz_students',JSON.stringify(students));
-  /* confetti if perfect */
+  await saveStudents(students);
   if(score===10)setTimeout(launchConfetti,400);
   document.getElementById('rNum').textContent=score;
   document.getElementById('dRight').textContent=score;
@@ -704,13 +686,12 @@ function showResult(){
   else{t='💪 حاول مجدداً!';m=`لا بأس يا ${name}، راجع وحاول مجدداً.`;}
   document.getElementById('rTitle').textContent=t;
   document.getElementById('rMsg').textContent=m;
-  /* performance chart */
   const chart=document.getElementById('perfChart');
   chart.innerHTML=userAnswers.map((ua,i)=>{
     const col=ua.isRight?'#28b478':'#dc3c3c';
-    const h=ua.isRight?70:32;
+    const h=ua.isRight?70:28;
     return `<div style="display:flex;flex-direction:column;align-items:center;gap:4px;flex:1;">
-      <div style="width:100%;max-width:28px;height:${h}px;background:${col};border-radius:4px 4px 2px 2px;opacity:.85;transition:height .6s ease;"></div>
+      <div style="width:100%;max-width:28px;height:${h}px;background:${col};border-radius:4px 4px 2px 2px;opacity:.85;"></div>
       <span style="color:rgba(180,200,255,.5);font-size:.62rem;font-weight:700;">${i+1}</span>
     </div>`;
   }).join('');
@@ -757,14 +738,7 @@ function showCert(){
   else{stars='⭐⭐';msg='تقدير خاص على المشاركة والمحاولة 〜';}
   document.getElementById('certStars').textContent=stars;
   document.getElementById('certMsg').textContent=msg;
-  document.getElementById('certName').style.display='inline-block';
   show('cert-page');
-}
-
-function clearStudents(){
-  if(confirm('هل تريد مسح بيانات جميع الطلاب؟ لا يمكن التراجع.')){
-    students=[];localStorage.removeItem('quiz_students');renderTeacher();
-  }
 }
 
 function restart(){
